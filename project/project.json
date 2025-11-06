@@ -1,0 +1,49 @@
+[
+    {
+        "title": "Grilli Cafe Website",
+        "tech": "HTML, CSS & JS",
+        "image": "./assets/img/project/Grilli_Cafee.png",
+        "desc":"This is my project for dicoding submission.",
+        "links": {
+            "demo": "https://2321d.github.io/Grilli_Cafe/",
+            "code": ""
+        }
+    },
+    {
+        "title": "Coffee Shop Website ",
+        "tech": "HTML, CSS & JS",
+        "image": "./assets/img/project/Kedai_Kopi.png",
+        "desc":"This is my for dicoding submission.",
+        "links": {
+            "demo": "https://2321d.github.io/Kedai_Kopi/#",
+            "code": ""
+        }
+    },{
+        "title": "Tourist Destination Website",
+        "tech": "HTML & CSS",
+        "image": "./assets/img/project/Destinasi_Wisata.png",
+        "desc":"This is my project for dicoding submission.",
+        "links": {
+            "demo": "https://2321d.github.io/Destinasi_Wisata//",
+            "code": ""
+        }
+    },{
+        "title": "Login Form Website",
+        "tech": "HTML & CSS",
+        "image": "./assets/img/project/Form_Login.png",
+        "desc": "This is my project for dicoding submission.",
+        "links": {
+            "demo": "https://2321d.github.io/Login_Form/",
+            "code": ""
+        }
+    },{
+        "title": "Portfolio Website",
+        "tech": "HTML, CSS, JS & BOOTSTRAP",
+        "image": "./assets/img/project/portfolio.png",
+        "desc": "This is my project for personal portfolio.",
+        "links": {
+            "demo": "https://2321d.github.io/Portofolio/",
+            "code": ""
+        }
+    }
+]
